@@ -1,0 +1,108 @@
+.university-landing{--au-navy:#14243f;--au-deep:#101d33;--au-gold:#efbd55;--au-paper:#f7f8fa;--au-text:#17263e;--au-muted:#536477;background:#fff;color:var(--au-text)}
+.university-landing p{color:var(--au-muted)}
+.landing-container{width:min(1320px,calc(100% - 80px));margin-inline:auto}
+.landing-utility{background:var(--au-deep);color:#d9e2ed;font-size:11px;letter-spacing:.15px}
+.landing-utility .landing-container{min-height:34px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.landing-utility b{display:inline-block;background:var(--au-gold);color:var(--au-deep);padding:2px 8px;border-radius:3px;margin-right:7px;font-size:9px;letter-spacing:.8px}
+.landing-utility a:hover{color:var(--au-gold)}
+.landing-header{background:var(--au-navy)!important;border-bottom:1px solid #ffffff20!important;backdrop-filter:none!important}
+.landing-nav-inner{min-height:78px;display:flex;align-items:center;gap:30px}
+.landing-brand{display:inline-flex;align-items:center;gap:10px;color:#fff!important;flex-shrink:0}
+.landing-shield{width:39px;height:47px;color:var(--au-gold);display:block}
+.landing-brand-text{display:grid;gap:0;line-height:1}
+.landing-brand-text strong{font:700 27px Georgia,serif;letter-spacing:.3px}
+.landing-brand-text small{font:700 9px Arial,sans-serif;letter-spacing:3.7px;color:var(--au-gold);margin-top:4px}
+.landing-nav{display:flex!important;align-items:center;justify-content:flex-end;gap:clamp(14px,2.1vw,32px);margin-left:auto;color:#f3f5f8}
+.landing-nav>a,.landing-nav .nav-label{font:600 13px Arial,sans-serif;color:#f3f5f8;white-space:nowrap;padding:28px 0;display:block}
+.landing-nav>a.current,.landing-nav .current .nav-label,.landing-nav>a:hover,.landing-nav .nav-label:hover{color:var(--au-gold)}
+.landing-nav .nav-group{position:relative}
+.landing-nav .mega-menu{background:#fff!important;color:var(--au-text)!important;border:1px solid #dce2eb!important;box-shadow:0 14px 32px #0e1c3430!important;min-width:190px;top:100%;left:0;padding:8px!important}
+.landing-nav .mega-menu a{color:var(--au-text)!important;padding:9px 12px!important;display:block;font-size:13px}
+.landing-nav .mega-menu a:hover{background:#edf2f8!important}
+.landing-login,.landing-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;white-space:nowrap;border-radius:999px;font:700 13px Arial,sans-serif;transition:transform .22s,background .22s,color .22s;line-height:1.2}
+.landing-login{background:var(--au-gold);color:var(--au-deep)!important;padding:12px 20px}
+.landing-button{background:var(--au-gold);color:var(--au-deep)!important;padding:15px 23px;border:1px solid var(--au-gold)}
+.landing-button:hover,.landing-login:hover{background:#ffd274;transform:translateY(-2px)}
+.landing-button-outline{background:transparent;color:inherit!important;border:1px solid currentColor}
+.landing-button-outline:hover{background:#ffffff22}
+.landing-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.landing-home-hero{position:relative;min-height:clamp(440px,66vh,720px);overflow:hidden;background:var(--au-navy);color:white}
+.landing-slide{position:absolute;inset:0;display:flex;align-items:center;opacity:0;visibility:hidden;background-image:linear-gradient(90deg,#101d33e8 0%,#14243fa8 43%,#14243f22 100%),var(--landing-image);background-size:cover;background-position:center;transition:opacity .8s,visibility .8s;}
+.landing-slide.is-active{opacity:1;visibility:visible}
+.landing-slide .landing-container{padding-bottom:38px}
+.landing-hero-kicker,.landing-kicker,.landing-section-title>span{display:inline-block;font:700 10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.landing-hero-kicker{color:var(--au-gold);border:1px solid #efbd5570;background:#14243f99;padding:6px 11px;border-radius:4px}
+.landing-slide h1,.landing-banner h1{font:700 clamp(46px,6.2vw,92px)/.99 Georgia,serif;letter-spacing:-2.5px;color:white;margin:20px 0 16px}
+.landing-slide h1 em{font-style:normal;color:var(--au-gold)}
+.landing-slide p,.landing-banner p{max-width:510px;color:#f3f5f9;font-size:clamp(15px,1.3vw,19px);line-height:1.65}
+.landing-slide-controls{position:absolute;bottom:20px;left:0;right:0;z-index:2;pointer-events:none}
+.landing-slide-controls .landing-container{display:flex;align-items:center;justify-content:space-between;color:#fff;font:700 11px Arial,sans-serif;letter-spacing:1.4px}
+.landing-slide-controls .landing-container>div{display:flex;gap:6px;pointer-events:auto}
+.landing-slide-controls button{width:32px;height:32px;color:#fff;background:#14243fa8;border:1px solid #ffffff75;border-radius:50%;font-size:14px}
+.landing-slide-controls button:hover{background:var(--au-gold);color:var(--au-deep)}
+.landing-banner{min-height:330px;display:flex;align-items:center;color:#fff;background-image:linear-gradient(90deg,#101d33ed,#14243f9c 55%,#14243f35),var(--landing-image);background-position:center;background-size:cover;padding:30px 0}
+.landing-breadcrumb{font:600 11px Arial,sans-serif;color:inherit;opacity:.8;margin-bottom:22px}
+.landing-breadcrumb a{text-decoration:underline;text-underline-offset:3px}
+.landing-banner h1{font-size:clamp(38px,5vw,70px);letter-spacing:-1.5px;margin:13px 0}
+.landing-section,.landing-split,.landing-academic-intro{padding-block:clamp(45px,6vw,90px)}
+.landing-split,.landing-academic-intro{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(30px,6vw,90px)}
+.landing-kicker,.landing-section-title>span,.university-landing .eyebrow{color:#536e87}
+.university-landing h1,.university-landing h2,.university-landing h3{color:var(--au-text)}
+.university-landing .landing-slide h1,.university-landing .landing-banner h1,.university-landing .landing-process h2,.university-landing .landing-process h3{color:#fff}
+.landing-split h2,.landing-academic-intro h1,.landing-section-title h2{font:700 clamp(31px,3.6vw,52px)/1.12 Georgia,serif;letter-spacing:-1px;margin:10px 0 16px}
+.landing-split p,.landing-academic-intro p,.landing-lab-panel p{font-size:16px;line-height:1.75;max-width:610px}
+.landing-photo{overflow:hidden;border-radius:13px;background:#e1e6ed;box-shadow:0 10px 30px #17263e19}
+.landing-photo img{width:100%;height:clamp(240px,30vw,440px);object-fit:cover;transition:transform .6s}
+.landing-photo:hover img{transform:scale(1.035)}
+.landing-muted,.landing-labs{background:var(--au-paper)}
+.landing-section-title{margin-bottom:26px}
+.landing-section-title p{max-width:700px}
+.landing-three,.landing-school-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.landing-info-card,.landing-school-card{background:#fff;border:1px solid #dce3ec;border-radius:13px;padding:24px;box-shadow:0 5px 18px #14243f0b;transition:transform .25s,box-shadow .25s}
+.landing-info-card:hover,.landing-school-card:hover{transform:translateY(-4px);box-shadow:0 12px 25px #14243f1c}
+.landing-info-card h3,.landing-school-card h3,.landing-lab-panel h3{font:700 24px/1.2 Georgia,serif;margin:0 0 10px}
+.landing-info-card a,.landing-school-card a{color:#285782;font-weight:700;font-size:13px}
+.landing-school-card>span{display:inline-grid;place-items:center;border-radius:50%;width:34px;height:34px;background:#f8e5b5;color:#624718;font-weight:700;font-size:12px;margin-bottom:18px}
+.landing-school-card>div{display:flex;gap:14px;flex-wrap:wrap;margin-top:15px}
+.landing-lab-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.landing-lab-tabs button{border:1px solid #cbd5e1;border-radius:999px;background:#fff;color:var(--au-text);padding:9px 16px;font-weight:600;font-size:13px}
+.landing-lab-tabs button[aria-selected=true]{background:var(--au-navy);border-color:var(--au-navy);color:white}
+.landing-lab-panel{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,4vw,60px);align-items:center;background:#fff;border:1px solid #dce3ec;border-radius:14px;overflow:hidden}
+.landing-lab-panel img{width:100%;height:clamp(230px,28vw,390px);object-fit:cover}
+.landing-lab-panel>div{padding:24px 24px 24px 0}
+.landing-lab-panel h3{font-size:clamp(28px,3vw,42px);margin:10px 0}
+.landing-process{background:var(--au-navy);color:#fff}
+.landing-process .landing-section-title{text-align:center}
+.landing-process .landing-section-title>span{color:var(--au-gold)}
+.landing-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.landing-steps article{padding:20px;border:1px solid #ffffff26;border-radius:12px;background:#ffffff08}
+.landing-steps b{display:grid;place-items:center;width:32px;height:32px;background:var(--au-gold);color:var(--au-deep);border-radius:50%;font-size:14px;margin-bottom:18px}
+.landing-steps h3{font:700 17px Georgia,serif}
+.landing-steps p{color:#d1dbea;font-size:13px;margin:0}
+.university-landing .section{color:var(--au-text)}
+.university-landing .section:not(.landing-process){background:#fff;border-color:#dce3ec}
+.university-landing .section-tint,.university-landing .section-dark,.university-landing .tour-section,.university-landing .faculty-academic-section{background:var(--au-paper)!important;border-color:#dce3ec!important}
+.university-landing .section-heading>p,.university-landing .section p{color:var(--au-muted)}
+.university-landing .stats-band,.university-landing .announcement,.university-landing .faculty-home-teaser{background:#eaf0f6;color:var(--au-text);border-color:#d5dfe9}
+.university-landing .stats-grid strong,.university-landing .stats-grid span,.university-landing .faculty-home-teaser h2{color:var(--au-text)}
+.university-landing .program-card,.university-landing .feature-card,.university-landing .news-card,.university-landing .school-tile,.university-landing .faculty-card,.university-landing .eligibility-grid article,.university-landing .steps-grid article,.university-landing .fee-card,.university-landing .catalog-note,.university-landing .callout,.university-landing .site-form,.university-landing .tour-overview{background:#fff!important;color:var(--au-text)!important;border-color:#d7e0ea!important;box-shadow:0 5px 18px #14243f0c}
+.university-landing .program-card p,.university-landing .feature-card p,.university-landing .news-card p,.university-landing .faculty-card p,.university-landing .school-tile,.university-landing .faculty-card h3,.university-landing .program-card h3,.university-landing .callout h2,.university-landing .tour-overview h3{color:var(--au-text)!important}
+.university-landing .arrow-link,.university-landing .faculty-card-link,.university-landing .school-tile i{color:#285782!important}
+.university-landing .site-footer{background:var(--au-deep)!important;color:#e2e9f2}
+.university-landing .site-footer p{color:#c0ccdb}
+.university-landing .landing-button-outline{color:var(--au-text)!important}
+.university-landing .landing-slide .landing-button-outline{color:white!important}
+@media(max-width:900px){.landing-container{width:calc(100% - 40px)}.landing-nav-inner{min-height:68px;gap:14px}.landing-menu-toggle{display:block!important;margin-left:auto;background:transparent;color:white;border:1px solid #ffffff55;border-radius:7px;padding:5px 10px}.landing-nav{display:none!important;position:absolute;top:100%;left:0;right:0;background:var(--au-navy);padding:8px 20px 18px;margin:0;align-items:stretch;gap:0}.landing-nav.nav-open{display:flex!important;flex-direction:column}.landing-nav>a,.landing-nav .nav-label{padding:12px 0}.landing-nav .mega-menu{position:static;display:none;box-shadow:none!important}.landing-nav .nav-group.open .mega-menu{display:block}.landing-steps{grid-template-columns:repeat(3,1fr)}.landing-three,.landing-school-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.landing-container{width:calc(100% - 32px)}.landing-utility .landing-container{font-size:9px}.landing-brand-text strong{font-size:21px}.landing-brand-text small{font-size:7px;letter-spacing:2.8px}.landing-shield{width:30px;height:37px}.landing-login{padding:9px 12px;font-size:11px}.landing-nav-inner{gap:8px}.landing-home-hero{min-height:470px}.landing-slide{background-image:linear-gradient(90deg,#101d33df,#14243f75),var(--landing-image)}.landing-slide h1{font-size:48px}.landing-split,.landing-academic-intro,.landing-lab-panel,.landing-three,.landing-school-grid{grid-template-columns:1fr}.landing-lab-panel>div{padding:0 18px 20px}.landing-steps{grid-template-columns:repeat(2,1fr)}.landing-banner{min-height:280px}.landing-academic-intro .landing-photo{grid-row:2}}
+@media(prefers-reduced-motion:reduce){.landing-slide,.landing-photo img,.landing-info-card,.landing-school-card,.landing-button{transition:none!important}}
+
+@view-transition{navigation:auto}
+@media(max-width:950px){
+ .landing-menu-toggle{display:block!important;margin-left:auto;background:transparent;color:white;border:1px solid #ffffff55;border-radius:7px;padding:5px 10px}
+ .landing-nav{display:none!important;position:absolute;top:100%;left:0;right:0;background:var(--au-navy);padding:8px 20px 18px;margin:0;align-items:stretch;gap:0}
+ .landing-nav.nav-open{display:flex!important;flex-direction:column}
+ .landing-nav>a,.landing-nav .nav-label{padding:12px 0}
+ .landing-nav .mega-menu{position:static;display:none;box-shadow:none!important}
+ .landing-nav .nav-group.open .mega-menu{display:block}
+}
+@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}

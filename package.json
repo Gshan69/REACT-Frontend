@@ -1,0 +1,20 @@
+{
+  "name": "alderbrook-university",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/material-navigation.jsx --bundle --minify --outfile=public/material-navigation.js",
+    "start": "node server.mjs",
+    "dev": "npm run build && node server.mjs"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/material": "^9.6.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

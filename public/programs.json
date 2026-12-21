@@ -1,0 +1,1198 @@
+{
+  "notice": "Alderbrook is a fictional demonstration institution. This catalogue and the sample 2027–28 fee schedules are educational reference content adapted from publicly published university programme and fee pages. They are not Alderbrook offers or quotes; programme availability, eligibility, exchange rates and charges must be confirmed with the institution issuing an offer. MBBS is a hypothetical display entry only: Alderbrook is not an NMC-recognised medical college and does not offer medical seats.",
+  "programs": [
+    {
+      "school": "School of Business",
+      "title": "BBA (Hons.)",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; selection and subject requirements are programme-specific.",
+      "description": "A broad business foundation in management, marketing, finance, analytics, and entrepreneurship.",
+      "feePlan": "humanities",
+      "featured": true
+    },
+    {
+      "school": "School of Business",
+      "title": "BBA (Hons.) – Advantage ACCA",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; professional body registration has separate requirements.",
+      "description": "Business honours study paired with an integrated professional accounting pathway.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Business",
+      "title": "BBA (Hons.) – Advantage CMA",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; professional body registration has separate requirements.",
+      "description": "Business honours study with management accounting and professional exam preparation.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Business",
+      "title": "BBA – Sports Management",
+      "level": "Undergraduate",
+      "duration": "3 years",
+      "eligibility": "10+2 or equivalent; programme-specific selection requirements apply.",
+      "description": "Business, leadership, event operations, and commercial practice in sport.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Business",
+      "title": "B.Com. (Hons.)",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; mathematics or commerce preparation is recommended.",
+      "description": "Accounting, finance, business law, taxation, and applied commerce for a changing economy.",
+      "feePlan": "humanities",
+      "featured": true
+    },
+    {
+      "school": "School of Business",
+      "title": "B.Com. (Hons.) – Advantage ACCA",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; professional body registration has separate requirements.",
+      "description": "Honours commerce study with an integrated international accounting pathway.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Business",
+      "title": "B.Com. (Hons.) – Advantage CMA",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; professional body registration has separate requirements.",
+      "description": "Honours commerce study with professional management accounting preparation.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Management & Technology",
+      "title": "B.Com. (Hons.) – CA Integrated",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; professional examination registration has separate requirements.",
+      "description": "An undergraduate commerce degree aligned with an integrated professional accounting pathway.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "B.Tech. in Computer Science & Engineering",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics plus the prescribed third subject; entrance score and minimum marks apply.",
+      "description": "Core computing, algorithms, software engineering, systems, and applied technology projects.",
+      "feePlan": "btechCse",
+      "featured": true
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "B.Tech. in CSE – Artificial Intelligence & Future Technologies",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Computer science foundations paired with emerging artificial intelligence and future technology domains.",
+      "feePlan": "btechAi"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "B.Tech. in CSE – Cloud Computing",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Distributed systems, cloud platforms, security, and scalable software infrastructure.",
+      "feePlan": "btechCse"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "B.Tech. in CSE – Full Stack Development",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "End-to-end software product design, web applications, databases, and deployment.",
+      "feePlan": "btechCse"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "B.Tech. in CSE – DevOps",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Software delivery, automation, cloud operations, observability, and reliable systems.",
+      "feePlan": "btechCse"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "B.Tech. in CSE – Cyber Security",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Secure computing, networks, digital forensics, risk, and responsible cyber practice.",
+      "feePlan": "btechCse"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "B.Tech. in CSE – Internet of Things",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Connected devices, embedded systems, sensor networks, and edge computing.",
+      "feePlan": "btechCse"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "B.Tech. in CSE – Software Product Engineering",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Product thinking, software architecture, user-centred design, and engineering practice.",
+      "feePlan": "btechCse"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "B.Tech. in CSE – Blockchain Technologies",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Distributed ledgers, cryptography, smart contracts, and decentralized application design.",
+      "feePlan": "btechCse"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "B.Tech. in Artificial Intelligence & Machine Learning",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Machine learning, intelligent systems, data foundations, and responsible AI applications.",
+      "feePlan": "btechAi"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "B.Tech. in Artificial Intelligence & Data Science",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Statistical learning, data engineering, machine intelligence, and decision systems.",
+      "feePlan": "btechAi"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "B.Tech. in Information Technology",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Information systems, networks, software platforms, and enterprise technology.",
+      "feePlan": "it"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "B.Tech. in IT – Data Analytics",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Data modelling, applied statistics, business intelligence, and analytical problem solving.",
+      "feePlan": "it"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "B.Tech. in IT – Augmented & Virtual Reality",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Immersive experience design, real-time computing, spatial interfaces, and 3D interaction.",
+      "feePlan": "it"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "BCA (Hons.)",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; mathematics requirements depend on the applicable admission rules.",
+      "description": "Application development, databases, software engineering, and practical computing foundations.",
+      "feePlan": "bca"
+    },
+    {
+      "school": "School of Applied Engineering",
+      "title": "B.Tech. in Aerospace Engineering",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Aircraft systems, aerodynamics, structures, propulsion, and engineering design.",
+      "feePlan": "engineering"
+    },
+    {
+      "school": "School of Applied Engineering",
+      "title": "B.Tech. in Civil Engineering",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Infrastructure, structural design, sustainable materials, and the built environment.",
+      "feePlan": "civil"
+    },
+    {
+      "school": "School of Applied Engineering",
+      "title": "B.Tech. in Electronics & Communication Engineering",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Communication systems, electronics, embedded design, and connected technologies.",
+      "feePlan": "engineering"
+    },
+    {
+      "school": "School of Applied Engineering",
+      "title": "B.Tech. in Electrical & Electronics Engineering",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Electrical power, electronics, control, energy systems, and practical engineering.",
+      "feePlan": "eee"
+    },
+    {
+      "school": "School of Applied Engineering",
+      "title": "B.Tech. in Mechanical Engineering",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Mechanics, manufacturing, thermal systems, product design, and automation.",
+      "feePlan": "engineering"
+    },
+    {
+      "school": "School of Applied Engineering",
+      "title": "B.Tech. in Production Engineering",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Manufacturing processes, quality, operations, materials, and production systems.",
+      "feePlan": "eee"
+    },
+    {
+      "school": "School of Applied Engineering",
+      "title": "B.Tech. in Biotechnology",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with the prescribed combination of Physics, Chemistry, Mathematics or Biology.",
+      "description": "Biological science, engineering methods, laboratory practice, and biotechnology applications.",
+      "feePlan": "biotech"
+    },
+    {
+      "school": "School of Law",
+      "title": "B.A. LL.B. (Hons.)",
+      "level": "Undergraduate",
+      "duration": "5 years",
+      "eligibility": "10+2 or equivalent; minimum marks and the prescribed law admission process apply.",
+      "description": "An integrated degree combining legal education with humanities and social science foundations.",
+      "feePlan": "law"
+    },
+    {
+      "school": "School of Law",
+      "title": "B.B.A. LL.B. (Hons.)",
+      "level": "Undergraduate",
+      "duration": "5 years",
+      "eligibility": "10+2 or equivalent; minimum marks and the prescribed law admission process apply.",
+      "description": "An integrated law degree connecting legal reasoning with business and management.",
+      "feePlan": "law"
+    },
+    {
+      "school": "School of Law",
+      "title": "LL.B.",
+      "level": "Undergraduate",
+      "duration": "3 years",
+      "eligibility": "A recognised bachelor’s degree; minimum marks and selection requirements apply.",
+      "description": "Professional legal education for graduates seeking to enter the legal profession.",
+      "feePlan": "law"
+    },
+    {
+      "school": "School of Liberal Arts & Humanities",
+      "title": "B.A. (Hons.) – Liberal Arts",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; programme-specific subject and minimum-mark requirements apply.",
+      "description": "Interdisciplinary study across economics, English, media, philosophy, politics, and sociology.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Liberal Arts & Humanities",
+      "title": "B.A. (Hons.) – Economics",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; programme-specific subject and minimum-mark requirements apply.",
+      "description": "Economic theory, policy, data, and the choices that shape societies and markets.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Liberal Arts & Humanities",
+      "title": "B.A. (Hons.) – English",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; programme-specific selection requirements apply.",
+      "description": "Literature, language, cultural study, critical writing, and interpretation.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Liberal Arts & Humanities",
+      "title": "B.A. (Hons.) – Media Studies",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; programme-specific selection requirements apply.",
+      "description": "Media, film, communication, digital culture, and contemporary creative practice.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Liberal Arts & Humanities",
+      "title": "B.A. (Hons.) – Philosophy",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; programme-specific selection requirements apply.",
+      "description": "Ethics, logic, knowledge, political thought, and the foundations of critical inquiry.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Liberal Arts & Humanities",
+      "title": "B.A. (Hons.) – Political Science",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; programme-specific selection requirements apply.",
+      "description": "Political institutions, public policy, international relations, and civic life.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Liberal Arts & Humanities",
+      "title": "B.A. (Hons.) – Sociology",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; programme-specific selection requirements apply.",
+      "description": "Social institutions, identity, communities, inequality, and social change.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Liberal Arts & Humanities",
+      "title": "B.Sc. (Hons.) – Psychology",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; programme-specific subject and minimum-mark requirements apply.",
+      "description": "Scientific study of behaviour, cognition, research methods, and wellbeing.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Liberal Arts & Humanities",
+      "title": "B.Sc. (Hons.) – Data Science",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Mathematics or an equivalent quantitative foundation, as prescribed.",
+      "description": "Statistics, computing, data analysis, and evidence-led decision making.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Sciences",
+      "title": "B.Sc. (Hons.) – Physics",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics or the prescribed equivalent combination.",
+      "description": "Classical and modern physics, quantitative methods, experiments, and scientific inquiry.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Sciences",
+      "title": "B.Sc. (Hons.) – Chemistry",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Chemistry and the prescribed science subjects.",
+      "description": "Chemical principles, laboratory science, materials, and analytical methods.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Sciences",
+      "title": "B.Sc. (Hons.) – Applied Mathematics",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Mathematics or equivalent quantitative preparation.",
+      "description": "Mathematical modelling, computation, statistics, and quantitative problem solving.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Liberal Arts & Humanities",
+      "title": "BFA – Fine Arts",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; portfolio or creative assessment may be part of selection.",
+      "description": "Studio practice, visual culture, critical reflection, and the development of an individual practice.",
+      "feePlan": "humanities"
+    },
+    {
+      "school": "School of Design",
+      "title": "B.Des. – Visual Communication & Brand Identity",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; portfolio and design aptitude assessment may apply.",
+      "description": "Visual storytelling, brand systems, typography, and communication design practice.",
+      "feePlan": "design"
+    },
+    {
+      "school": "School of Design",
+      "title": "B.Des. – Transportation Design",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; portfolio and design aptitude assessment may apply.",
+      "description": "Mobility concepts, industrial design methods, user research, and prototyping.",
+      "feePlan": "design"
+    },
+    {
+      "school": "School of Design",
+      "title": "B.Des. – Product Design",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; portfolio and design aptitude assessment may apply.",
+      "description": "Human-centred product strategy, form development, materials, and making.",
+      "feePlan": "design"
+    },
+    {
+      "school": "School of Design",
+      "title": "B.Des. – Space & Interior Design",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; portfolio and design aptitude assessment may apply.",
+      "description": "Spatial planning, interior environments, material exploration, and sustainable design.",
+      "feePlan": "design"
+    },
+    {
+      "school": "School of Design",
+      "title": "B.Des. – Interaction Design",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; portfolio and design aptitude assessment may apply.",
+      "description": "Digital products, user research, interface systems, and interaction prototyping.",
+      "feePlan": "design"
+    },
+    {
+      "school": "School of Design",
+      "title": "B.Des. – Game Design",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 or equivalent; portfolio and design aptitude assessment may apply.",
+      "description": "Game mechanics, narrative, visual worlds, prototyping, and interactive experiences.",
+      "feePlan": "design"
+    },
+    {
+      "school": "School of Aviation Studies",
+      "title": "B.Sc. – Aviation",
+      "level": "Undergraduate",
+      "duration": "3 years",
+      "eligibility": "10+2 with the prescribed science subjects; aviation medical and licensing rules may apply to specific pathways.",
+      "description": "Aviation operations, safety, airport systems, and the foundations of flight.",
+      "feePlan": "aviation"
+    },
+    {
+      "school": "School of Aviation Studies",
+      "title": "BBA – Aviation Management",
+      "level": "Undergraduate",
+      "duration": "3 years",
+      "eligibility": "10+2 or equivalent; selection requirements apply.",
+      "description": "Business and operations management for airports, airlines, and aviation services.",
+      "feePlan": "aviation"
+    },
+    {
+      "school": "Alderbrook School of Medicine",
+      "title": "MBBS – Bachelor of Medicine, Bachelor of Surgery",
+      "degreeAward": "Bachelor of Medicine, Bachelor of Surgery (MBBS)",
+      "level": "Undergraduate",
+      "duration": "4.5 academic years plus 1 year compulsory rotating medical internship",
+      "eligibility": "For India, applicants must meet current NEET-UG and counselling requirements and the applicable 10+2 science subject and marks rules. Final eligibility is governed by current NMC/NTA notices and the recognised college’s admission process.",
+      "description": "A course outline spanning foundational biomedical sciences, para-clinical learning, supervised clinical rotations, community health, and a compulsory rotating internship.",
+      "admissionProcess": "NEET-UG qualification followed by the applicable central or state counselling and seat-allotment process, document verification, and medical-college admission. No admission is possible without the required regulatory approval.",
+      "feePlan": "mbbs",
+      "featured": true,
+      "notice": "Alderbrook is a fictional website prototype, not a medical college. This MBBS listing does not represent an approved or recognised programme and cannot be used to apply for medical study.",
+      "studyAreas": "Phase I foundations: anatomy, physiology, biochemistry, and early clinical exposure. Para-clinical study: pathology, microbiology, pharmacology, forensic medicine, and toxicology. Clinical learning: community medicine, medicine, surgery, paediatrics, obstetrics and gynaecology, ophthalmology, ENT, orthopaedics, psychiatry, dermatology, and supervised hospital rotations. The 4.5 academic years are followed by a compulsory rotating internship of at least 12 months. Exact curriculum and phase sequence follow current NMC regulations and the recognised institution handbook.",
+      "progression": "Nine academic semesters over 4.5 years, professional examinations and competency assessments, followed by a 12-month compulsory rotating medical internship. Internship and award requirements are governed by current NMC regulations and the recognised institution."
+    },
+    {
+      "school": "Quantum AI School for Advanced Research",
+      "title": "B.Tech. in CSE – Quantum Computing & Information Science",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Computing foundations, quantum information, algorithms, and advanced technology practice.",
+      "feePlan": "quantum"
+    },
+    {
+      "school": "Quantum AI School for Advanced Research",
+      "title": "B.Tech. in Robotics & Artificial Intelligence",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Robotics, intelligent systems, automation, sensing, and applied AI.",
+      "feePlan": "quantum"
+    },
+    {
+      "school": "Quantum AI School for Advanced Research",
+      "title": "B.Tech. in Cyber-Physical Systems",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "eligibility": "10+2 with Physics and Mathematics; entrance score and minimum marks apply.",
+      "description": "Integrated computation, control, sensors, and connected physical systems.",
+      "feePlan": "quantum"
+    },
+    {
+      "school": "School of Business",
+      "title": "MBA – Business Analytics & Artificial Intelligence",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree with prescribed minimum marks; an accepted management test and selection stages apply.",
+      "description": "Management foundations with analytics, AI-enabled decision making, and applied projects.",
+      "feePlan": "mba"
+    },
+    {
+      "school": "School of Business",
+      "title": "MBA – Finance",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree with prescribed minimum marks; an accepted management test and selection stages apply.",
+      "description": "Corporate finance, investment analysis, financial strategy, and leadership.",
+      "feePlan": "mba"
+    },
+    {
+      "school": "School of Business",
+      "title": "MBA – Marketing",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree with prescribed minimum marks; an accepted management test and selection stages apply.",
+      "description": "Customer insight, brand strategy, digital marketing, and commercial growth.",
+      "feePlan": "mba"
+    },
+    {
+      "school": "School of Business",
+      "title": "MBA – Human Resources",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree with prescribed minimum marks; an accepted management test and selection stages apply.",
+      "description": "People strategy, organisational behaviour, talent development, and workplace transformation.",
+      "feePlan": "mba"
+    },
+    {
+      "school": "School of Business",
+      "title": "MBA – Product Management",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree with prescribed minimum marks; an accepted management test and selection stages apply.",
+      "description": "Product discovery, customer research, digital strategy, and cross-functional leadership.",
+      "feePlan": "mba"
+    },
+    {
+      "school": "School of Business",
+      "title": "MBA – Operations",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree with prescribed minimum marks; an accepted management test and selection stages apply.",
+      "description": "Operations strategy, supply chains, quality, and process improvement.",
+      "feePlan": "mba"
+    },
+    {
+      "school": "School of Business",
+      "title": "MBA – Digital Transformation",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree with prescribed minimum marks; an accepted management test and selection stages apply.",
+      "description": "Digital business models, technology strategy, change leadership, and implementation.",
+      "feePlan": "mba"
+    },
+    {
+      "school": "School of Business",
+      "title": "MBA – Entrepreneurship & Family Business",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree with prescribed minimum marks; an accepted management test and selection stages apply.",
+      "description": "Venture creation, innovation, family-enterprise governance, and growth strategy.",
+      "feePlan": "mba"
+    },
+    {
+      "school": "School of Business",
+      "title": "MBA – Digital Banking & Payments",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree with prescribed minimum marks; an accepted management test and selection stages apply.",
+      "description": "Digital banking, payments, financial platforms, regulation, and customer experience.",
+      "feePlan": "mba"
+    },
+    {
+      "school": "School of Business",
+      "title": "MBA – Algorithmic Trading & Quantitative Finance",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree with prescribed minimum marks; an accepted management test and selection stages apply.",
+      "description": "Quantitative finance, market data, algorithmic strategies, and financial risk.",
+      "feePlan": "mba"
+    },
+    {
+      "school": "School of Business",
+      "title": "MBA – Blockchain & Decentralised Finance",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree with prescribed minimum marks; an accepted management test and selection stages apply.",
+      "description": "Digital assets, decentralised finance, blockchain platforms, and financial innovation.",
+      "feePlan": "mba"
+    },
+    {
+      "school": "School of Management & Technology",
+      "title": "MBA – FinTech",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree with prescribed minimum marks; selection requirements apply.",
+      "description": "Financial technology, digital banking, payments, market systems, and innovation.",
+      "feePlan": "mbaFintech"
+    },
+    {
+      "school": "School of Management & Technology",
+      "title": "MBA – Finance & Capital Markets",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree with prescribed minimum marks; selection requirements apply.",
+      "description": "Capital markets, investment practice, financial analysis, and market regulation.",
+      "feePlan": "mbaFintech"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "MCA",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Relevant bachelor’s degree; mathematics at 10+2 or undergraduate level may be required.",
+      "description": "Advanced application development, systems, software engineering, and computing practice.",
+      "feePlan": "mca"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "MCA – Data Science",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Relevant bachelor’s degree; mathematics at 10+2 or undergraduate level may be required.",
+      "description": "Applied data engineering, analytics, statistical learning, and computing.",
+      "feePlan": "mca"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "MCA – Generative AI",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Relevant bachelor’s degree; mathematics at 10+2 or undergraduate level may be required.",
+      "description": "Generative models, AI application engineering, data, evaluation, and responsible deployment.",
+      "feePlan": "mca"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "MCA – Game Design",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Relevant bachelor’s degree; programme-specific portfolio or selection criteria may apply.",
+      "description": "Interactive media, game technologies, prototyping, and production workflows.",
+      "feePlan": "mca"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "M.Tech. in Computer Science & Engineering",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "B.E./B.Tech. in a related discipline or MCA with prescribed minimum marks.",
+      "description": "Advanced computing, systems, research methods, and specialist technical study.",
+      "feePlan": "mtech"
+    },
+    {
+      "school": "School of Advanced Computing",
+      "title": "M.Tech. in Artificial Intelligence & Data Science",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "B.E./B.Tech. in a related discipline or MCA with prescribed minimum marks.",
+      "description": "Advanced machine learning, data science, research, and intelligent systems.",
+      "feePlan": "mtech"
+    },
+    {
+      "school": "School of Applied Engineering",
+      "title": "M.Tech. in VLSI & Embedded Systems",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "B.E./B.Tech. in an appropriate engineering discipline with prescribed marks.",
+      "description": "Integrated circuit design, embedded platforms, verification, and hardware systems.",
+      "feePlan": "mtech"
+    },
+    {
+      "school": "Quantum AI School for Advanced Research",
+      "title": "M.Tech. in Quantum Computing",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Relevant engineering, computing, mathematics, or science degree; subject to programme rules.",
+      "description": "Quantum algorithms, information science, computing systems, and research practice.",
+      "feePlan": "mtech"
+    },
+    {
+      "school": "Quantum AI School for Advanced Research",
+      "title": "M.Tech. in Artificial Intelligence & Deep Learning",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Relevant engineering, computing, mathematics, or science degree; subject to programme rules.",
+      "description": "Advanced AI, deep learning, applied research, and intelligent systems engineering.",
+      "feePlan": "mtech"
+    },
+    {
+      "school": "Quantum AI School for Advanced Research",
+      "title": "M.Tech. in AI-Powered Robotics & Automation Systems",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Relevant engineering, computing, mathematics, or science degree; subject to programme rules.",
+      "description": "Robotic platforms, control, perception, automation, and intelligent manufacturing.",
+      "feePlan": "mtech"
+    },
+    {
+      "school": "Quantum AI School for Advanced Research",
+      "title": "M.Tech. in Cognitive Computing",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Relevant engineering, computing, mathematics, or science degree; subject to programme rules.",
+      "description": "Cognitive systems, human-computer interaction, and advanced computational models.",
+      "feePlan": "mtech"
+    },
+    {
+      "school": "Quantum AI School for Advanced Research",
+      "title": "M.Tech. in Ethical AI & Responsible Innovation",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Relevant engineering, computing, mathematics, or science degree; subject to programme rules.",
+      "description": "AI assurance, governance, safety, ethical methods, and responsible product design.",
+      "feePlan": "mtech"
+    },
+    {
+      "school": "Quantum AI School for Advanced Research",
+      "title": "M.Tech. in Hybrid AI Systems",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Relevant engineering, computing, mathematics, or science degree; subject to programme rules.",
+      "description": "Hybrid models, computing architectures, applied AI, and interdisciplinary research.",
+      "feePlan": "mtech"
+    },
+    {
+      "school": "School of Sciences",
+      "title": "M.Sc. in Data Science",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree in a relevant discipline with prescribed minimum marks.",
+      "description": "Statistics, computing, machine learning, and research-led data applications.",
+      "feePlan": "mscData"
+    },
+    {
+      "school": "School of Sciences",
+      "title": "M.Sc. in Chemistry (Organic)",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "B.Sc. with Chemistry or an equivalent relevant science qualification.",
+      "description": "Advanced organic chemistry, laboratory methods, materials, and research.",
+      "feePlan": "mscData"
+    },
+    {
+      "school": "School of Liberal Arts & Humanities",
+      "title": "M.Sc. Applied Psychology",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "A relevant bachelor’s degree; psychology background and minimum marks depend on programme rules.",
+      "description": "Applied psychological science, assessment, research methods, and professional practice.",
+      "feePlan": "mscData"
+    },
+    {
+      "school": "School of Liberal Arts & Humanities",
+      "title": "M.A. English – Creative Writing",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree from a recognised institution; writing sample or interview may apply.",
+      "description": "Literary study, workshop practice, editing, and original creative work.",
+      "feePlan": "mscData"
+    },
+    {
+      "school": "School of Law",
+      "title": "LL.M.",
+      "level": "Postgraduate",
+      "duration": "1 year",
+      "eligibility": "LL.B. or an equivalent recognised law degree with prescribed minimum marks.",
+      "description": "Advanced legal study, specialist pathways, research, and professional development.",
+      "feePlan": "law"
+    },
+    {
+      "school": "School of Liberal Arts & Humanities",
+      "title": "Master of Performing Arts",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree; performing arts training, certificate, portfolio, or audition may apply.",
+      "description": "Advanced performance, practice-led inquiry, artistic production, and cultural engagement.",
+      "feePlan": "performingArts"
+    },
+    {
+      "school": "School of Design",
+      "title": "M.Des. in Transdisciplinary Design",
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "eligibility": "Bachelor’s degree in a relevant discipline; portfolio and interview may apply.",
+      "description": "Design research for complex social, technological, and environmental challenges.",
+      "feePlan": "design"
+    },
+    {
+      "school": "Doctoral Studies",
+      "title": "Ph.D. in Management",
+      "level": "Doctoral",
+      "duration": "3–6 years",
+      "eligibility": "Relevant master’s degree, normally 55%; research proposal, entrance assessment, and interview apply.",
+      "description": "Original research across management, finance, marketing, operations, and organisational studies.",
+      "feePlan": "doctoral"
+    },
+    {
+      "school": "Doctoral Studies",
+      "title": "Ph.D. in Computer Science & Engineering",
+      "level": "Doctoral",
+      "duration": "3–6 years",
+      "eligibility": "Relevant master’s degree, normally 55%; research proposal, entrance assessment, and interview apply.",
+      "description": "Research in computing, artificial intelligence, cybersecurity, data, and emerging systems.",
+      "feePlan": "doctoral"
+    },
+    {
+      "school": "Doctoral Studies",
+      "title": "Ph.D. in Engineering & Technology",
+      "level": "Doctoral",
+      "duration": "3–6 years",
+      "eligibility": "Relevant master’s degree, normally 55%; research proposal, entrance assessment, and interview apply.",
+      "description": "Research across aerospace, civil, electrical, electronics, mechanical, and biotechnology disciplines.",
+      "feePlan": "doctoral"
+    },
+    {
+      "school": "Doctoral Studies",
+      "title": "Ph.D. in Law",
+      "level": "Doctoral",
+      "duration": "3–6 years",
+      "eligibility": "Relevant master’s degree, normally 55%; research proposal, entrance assessment, and interview apply.",
+      "description": "Legal scholarship spanning public law, corporate law, technology, policy, and justice.",
+      "feePlan": "doctoral"
+    },
+    {
+      "school": "Doctoral Studies",
+      "title": "Ph.D. in Economics",
+      "level": "Doctoral",
+      "duration": "3–6 years",
+      "eligibility": "Relevant master’s degree, normally 55%; research proposal, entrance assessment, and interview apply.",
+      "description": "Research in applied microeconomics, econometrics, labour, international, and macroeconomics.",
+      "feePlan": "doctoral"
+    },
+    {
+      "school": "Doctoral Studies",
+      "title": "Ph.D. in Liberal Arts & Humanities",
+      "level": "Doctoral",
+      "duration": "3–6 years",
+      "eligibility": "Relevant master’s degree, normally 55%; research proposal, entrance assessment, and interview apply.",
+      "description": "Interdisciplinary scholarship in literature, media, philosophy, politics, psychology, and society.",
+      "feePlan": "doctoral"
+    },
+    {
+      "school": "Doctoral Studies",
+      "title": "Ph.D. in Applied Mathematics",
+      "level": "Doctoral",
+      "duration": "3–6 years",
+      "eligibility": "Relevant master’s degree, normally 55%; research proposal, entrance assessment, and interview apply.",
+      "description": "Mathematical research in statistics, modelling, computation, and applied methods.",
+      "feePlan": "doctoral"
+    },
+    {
+      "school": "Doctoral Studies",
+      "title": "Ph.D. in Sciences",
+      "level": "Doctoral",
+      "duration": "3–6 years",
+      "eligibility": "Relevant master’s degree, normally 55%; research proposal, entrance assessment, and interview apply.",
+      "description": "Original inquiry in physics, chemistry, biotechnology, and related sciences.",
+      "feePlan": "doctoral"
+    },
+    {
+      "school": "Doctoral Studies",
+      "title": "Ph.D. in Design & Performing Arts",
+      "level": "Doctoral",
+      "duration": "3–6 years",
+      "eligibility": "Relevant master’s degree, normally 55%; research proposal, entrance assessment, and interview apply.",
+      "description": "Practice-led and scholarly research across design, creative practice, and performance.",
+      "feePlan": "doctoral"
+    },
+    {
+      "school": "Doctoral Studies",
+      "title": "Ph.D. in Indian Knowledge Systems",
+      "level": "Doctoral",
+      "duration": "3–6 years",
+      "eligibility": "Relevant master’s degree, normally 55%; research proposal, entrance assessment, and interview apply.",
+      "description": "Interdisciplinary research in knowledge traditions, texts, arts, mathematics, and culture.",
+      "feePlan": "doctoral"
+    }
+  ],
+  "feePlans": [
+    {
+      "id": "btechCse",
+      "title": "B.Tech. CSE and listed specialisations",
+      "duration": "4 years",
+      "totalInr": "₹18,00,000",
+      "totalUsd": "US$23,000",
+      "registration": "₹25,000 / US$500",
+      "installments": [
+        "Year 1: ₹4,25,000 / US$5,250",
+        "Year 2: ₹4,50,000 / US$5,750",
+        "Year 3: ₹4,50,000 / US$5,750",
+        "Year 4: ₹4,50,000 / US$5,750"
+      ],
+      "note": "Selected published 2027 schedules; a few named specialisations have a different fee."
+    },
+    {
+      "id": "btechAi",
+      "title": "B.Tech. Artificial Intelligence & Machine Learning",
+      "duration": "4 years",
+      "totalInr": "₹20,00,000",
+      "totalUsd": "US$25,600",
+      "registration": "₹25,000 / US$500",
+      "installments": [
+        "Year 1: ₹4,75,000 / US$5,900",
+        "Year 2: ₹5,00,000 / US$6,400",
+        "Year 3: ₹5,00,000 / US$6,400",
+        "Year 4: ₹5,00,000 / US$6,400"
+      ],
+      "note": "Published 2027 schedule; AI & Data Science and some newer tracks may differ."
+    },
+    {
+      "id": "it",
+      "title": "B.Tech. Information Technology family",
+      "duration": "4 years",
+      "totalInr": "Programme-specific",
+      "totalUsd": "Programme-specific",
+      "registration": "Common published reference: ₹25,000 / US$500",
+      "installments": [
+        "Installment amounts are published separately for IT, Data Analytics, and AR/VR."
+      ],
+      "note": "Confirm the exact named IT programme schedule before accepting an offer."
+    },
+    {
+      "id": "civil",
+      "title": "B.Tech. Civil Engineering",
+      "duration": "4 years",
+      "totalInr": "₹8,00,000",
+      "totalUsd": "US$10,250",
+      "registration": "₹25,000 / US$500",
+      "installments": [
+        "Year 1: ₹1,75,000 / US$2,100",
+        "Years 2–4: ₹2,00,000 / US$2,550 each year"
+      ],
+      "note": "Published 2027 schedule."
+    },
+    {
+      "id": "eee",
+      "title": "B.Tech. Electrical & Electronics / Production Engineering",
+      "duration": "4 years",
+      "totalInr": "₹10,00,000",
+      "totalUsd": "US$12,800",
+      "registration": "₹25,000 / US$500",
+      "installments": [
+        "Year 1: ₹2,25,000 / US$2,700",
+        "Years 2–4: ₹2,50,000 / US$3,200 each year"
+      ],
+      "note": "Published 2027 schedule; verify each degree and campus schedule."
+    },
+    {
+      "id": "biotech",
+      "title": "B.Tech. Biotechnology",
+      "duration": "4 years",
+      "totalInr": "₹12,00,000",
+      "totalUsd": "US$15,350",
+      "registration": "₹25,000 / US$500",
+      "installments": [
+        "Year 1: ₹2,75,000 / US$3,300",
+        "Years 2–4: ₹3,00,000 / US$3,850 each year"
+      ],
+      "note": "Published 2027 schedule."
+    },
+    {
+      "id": "engineering",
+      "title": "Other B.Tech. engineering degrees",
+      "duration": "4 years",
+      "totalInr": "Varies by programme",
+      "totalUsd": "Varies by programme",
+      "registration": "Published schedules commonly show ₹25,000 / US$500",
+      "installments": [
+        "The official schedule is course-specific; download the current fee circular before planning payments."
+      ],
+      "note": "No single fee should be assumed across engineering disciplines."
+    },
+    {
+      "id": "bca",
+      "title": "BCA (Hons.)",
+      "duration": "4 years",
+      "totalInr": "₹10,00,000",
+      "totalUsd": "US$12,800",
+      "registration": "₹25,000 / US$500",
+      "installments": [
+        "Year 1: ₹2,25,000 / US$2,700",
+        "Years 2–4: ₹2,50,000 / US$3,200 each year"
+      ],
+      "note": "Published 2027 schedule; additional professional development and alumni charges may apply."
+    },
+    {
+      "id": "humanities",
+      "title": "Selected B.A., B.Sc., BBA, B.Com., and BFA honours programmes",
+      "duration": "4 years",
+      "totalInr": "₹14,00,000",
+      "totalUsd": "US$17,900",
+      "registration": "₹25,000 / US$500",
+      "installments": [
+        "Year 1: ₹3,25,000 / US$3,975",
+        "Years 2–4: ₹3,50,000 / US$4,475 each year"
+      ],
+      "note": "Published 2027 reference for the listed honours fee family; named courses may differ. Additional charges may apply."
+    },
+    {
+      "id": "design",
+      "title": "B.Des. / M.Des. design programmes",
+      "duration": "4 years UG; 2 years PG",
+      "totalInr": "B.Des.: ₹16,00,000",
+      "totalUsd": "B.Des.: US$20,450",
+      "registration": "₹25,000 / US$500",
+      "installments": [
+        "B.Des. Year 1: ₹3,75,000 / US$4,650",
+        "B.Des. Years 2–4: ₹4,00,000 / US$5,100 each year"
+      ],
+      "note": "Published 2027 undergraduate B.Des. schedule. Postgraduate design fee is separately set."
+    },
+    {
+      "id": "law",
+      "title": "Law programmes",
+      "duration": "3–5 years UG; 1 year LL.M.",
+      "totalInr": "Programme-specific",
+      "totalUsd": "Programme-specific",
+      "registration": "See the current programme fee circular",
+      "installments": [
+        "B.A. LL.B., B.B.A. LL.B., LL.B., and LL.M. have separate fee schedules."
+      ],
+      "note": "Confirm the exact programme and intake schedule."
+    },
+    {
+      "id": "aviation",
+      "title": "Aviation programmes",
+      "duration": "3 years",
+      "totalInr": "Programme-specific",
+      "totalUsd": "Programme-specific",
+      "registration": "B.Sc. Aviation reference: ₹25,000 / US$500",
+      "installments": [
+        "B.Sc. Aviation and BBA Aviation Management are separately priced."
+      ],
+      "note": "Aviation training, licensing, flight hours, or external services may carry additional charges where applicable."
+    },
+    {
+      "id": "quantum",
+      "title": "Quantum AI undergraduate programmes",
+      "duration": "4 years",
+      "totalInr": "Programme-specific",
+      "totalUsd": "Programme-specific",
+      "registration": "Confirm the 2027 programme circular",
+      "installments": [
+        "Newly published tracks carry individual fee schedules."
+      ],
+      "note": "Use the fee notice linked to the exact programme title."
+    },
+    {
+      "id": "mba",
+      "title": "MBA – School of Business reference schedule",
+      "duration": "2 years",
+      "totalInr": "₹16,00,000",
+      "totalUsd": "US$20,450",
+      "registration": "₹25,000 processing + ₹25,000 virtual course / US$500 each",
+      "installments": [
+        "Admission: ₹5,50,000 / approx. US$6,600",
+        "Second: ₹5,00,000 / approx. US$6,425",
+        "Third: ₹5,00,000 / approx. US$6,425"
+      ],
+      "note": "Published schedule total shown by the programme page; batches, school, and fee revision can change the schedule."
+    },
+    {
+      "id": "mbaFintech",
+      "title": "MBA FinTech / Capital Markets",
+      "duration": "2 years",
+      "totalInr": "Programme-specific",
+      "totalUsd": "Programme-specific",
+      "registration": "See the current programme fee circular",
+      "installments": [
+        "Separate schedule published for this programme and intake."
+      ],
+      "note": "Do not use the School of Business MBA schedule as a quote for another MBA."
+    },
+    {
+      "id": "mca",
+      "title": "MCA and listed MCA specialisations",
+      "duration": "2 years",
+      "totalInr": "₹5,00,000",
+      "totalUsd": "US$6,400",
+      "registration": "₹25,000 / US$500",
+      "installments": [
+        "Year 1: ₹2,25,000 / US$2,700",
+        "Year 2: ₹2,50,000 / US$3,200"
+      ],
+      "note": "Published 2027 schedule; listed total includes registration and instalments; additional charges may apply."
+    },
+    {
+      "id": "mtech",
+      "title": "M.Tech. / selected M.Sc. reference schedule",
+      "duration": "2 years",
+      "totalInr": "₹4,00,000 for M.Tech. AI & Data Science and M.Sc. Data Science references",
+      "totalUsd": "US$5,150 for those references",
+      "registration": "₹25,000 / US$500",
+      "installments": [
+        "Year 1: ₹1,75,000 / US$2,100",
+        "Year 2: ₹2,00,000 / US$2,550"
+      ],
+      "note": "Only applies to the cited programmes; VLSI, CSE, chemistry, and Quantum AI degrees may have other schedules."
+    },
+    {
+      "id": "mscData",
+      "title": "Selected postgraduate arts and science programmes",
+      "duration": "2 years",
+      "totalInr": "Programme-specific",
+      "totalUsd": "Programme-specific",
+      "registration": "See the programme fee notice",
+      "installments": [
+        "Tuition is published separately by programme and intake."
+      ],
+      "note": "The M.Sc. Data Science reference schedule is shown in the preceding M.Tech. / M.Sc. card."
+    },
+    {
+      "id": "performingArts",
+      "title": "Master of Performing Arts",
+      "duration": "2 years",
+      "totalInr": "Published schedule varies by category",
+      "totalUsd": "Published schedule varies by category",
+      "registration": "₹25,000 / US$400",
+      "installments": [
+        "Programme-specific instalments are set in the 2027–29 fee circular."
+      ],
+      "note": "Indian/SAARC and foreign-national fee categories differ."
+    },
+    {
+      "id": "doctoral",
+      "title": "Ph.D. programmes across disciplines",
+      "duration": "3–6 years; annual fee while enrolled",
+      "totalInr": "₹50,000 registration + ₹1,00,000 per annum",
+      "totalUsd": "US$650 registration + US$1,300 per annum",
+      "registration": "₹50,000 / US$650",
+      "installments": [
+        "Year 1: registration and first annual programme fee as stated in the offer",
+        "Following years: ₹1,00,000 / US$1,300 annually, due by the published annual deadline"
+      ],
+      "note": "Comprehensive examination, thesis submission, doctoral scroll, alumni, and convocation charges may be additional. Total depends on time to thesis submission."
+    },
+    {
+      "id": "mbbs",
+      "title": "MBBS · 2026–27 published reference schedule",
+      "duration": "Tuition charged over 4.5 academic years; one-year internship follows",
+      "totalInr": "₹1,12,50,000 tuition · general category",
+      "totalUsd": "US$2,25,000 tuition · NRI category",
+      "registration": "₹5,000 reference processing charge; Alderbrook collects no fees",
+      "installments": [
+        "General category: ₹25,00,000 at the start of each of four academic fee years, then ₹12,50,000 for the final half-year.",
+        "NRI category: US$50,000 at the start of each of four academic fee years, then US$25,000 for the final half-year. This is a separate category, not a currency conversion.",
+        "First-year other fees listed in the source schedule: ₹1,81,250 (general) or ₹94,000 (NRI), payable in INR.",
+        "First-year hostel and mess reference: ₹94,000 per year (general) or US$1,600 per year (NRI); check later-year rates and availability.",
+        "The source lists a ₹5,000 non-refundable admission processing charge. Counselling deposits, examination, travel, insurance, and other costs may be additional."
+      ],
+      "note": "Reference only, based on a medical institution public 2026–27 schedule. This is not an Alderbrook fee, quote, or offer. The USD amount applies to a separate NRI seat category and is not an INR conversion. Alderbrook is fictional and is not an NMC-recognised medical college."
+    }
+  ]
+}
