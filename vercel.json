@@ -1,0 +1,29 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/index", "destination": "/index.html" },
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/academics", "destination": "/academics.html" },
+    { "source": "/admin", "destination": "/admin.html" },
+    { "source": "/admissions", "destination": "/admissions.html" },
+    { "source": "/alumni-login", "destination": "/alumni-login.html" },
+    { "source": "/alumini-login", "destination": "/alumni-login.html" },
+    { "source": "/campus", "destination": "/campus.html" },
+    { "source": "/contact", "destination": "/contact.html" },
+    { "source": "/departments", "destination": "/departments.html" },
+    { "source": "/downloads", "destination": "/downloads.html" },
+    { "source": "/faculty", "destination": "/faculty.html" },
+    { "source": "/faculty-login", "destination": "/faculty-login.html" },
+    { "source": "/faq", "destination": "/faq.html" },
+    { "source": "/international", "destination": "/international.html" },
+    { "source": "/login", "destination": "/login.html" },
+    { "source": "/placements", "destination": "/placements.html" },
+    { "source": "/privacy", "destination": "/privacy.html" },
+    { "source": "/research", "destination": "/research.html" },
+    { "source": "/scholarships", "destination": "/scholarships.html" },
+    { "source": "/signup", "destination": "/signup.html" },
+    { "source": "/student-login", "destination": "/student-login.html" },
+    { "source": "/terms", "destination": "/terms.html" }
+  ]
+}
